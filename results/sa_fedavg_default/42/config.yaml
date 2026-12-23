@@ -1,0 +1,53 @@
+calibration:
+  clip_out_of_bounds: true
+  method: isotonic
+data:
+  alpha: 0.5
+  dataset_name: pima
+  federated_preprocessing: false
+  min_samples_per_class: 3
+  noise_rate: 0.05
+  test_size: 0.2
+  val_size: 0.2
+experiment:
+  description: Surgery-Aware Federated Averaging on 4-qubit VQC
+  name: sa_fedavg_default
+explainability:
+  learning_rate: 0.05
+  max_depth: 3
+  n_estimators: 100
+  surrogate: xgboost
+federated:
+  consensus_threshold: 0.5
+  finetune_epochs: 25
+  local_epochs: 50
+  num_clients: 5
+  round_surgery: 1
+  rounds: 6
+model:
+  ansatz_type: HardwareEfficientAnsatz
+  kappa: 1.0
+  measurement: PauliZ_0
+  n_layers: 2
+  n_qubits: 4
+  rotation_gate: Y
+optimizer:
+  min_iter: 30
+  name: COBYLA
+  rhobeg: 0.2
+  tol: 0.001
+reproducibility:
+  seed: 42
+  seeds:
+  - 42
+  - 123
+  - 999
+  - 101
+  - 777
+surgery:
+  layer_scoring: composite
+  mode: mild
+training:
+  lambda_reg: 0.0001
+  w_pos_max: 1.8
+  w_pos_min: 1.0

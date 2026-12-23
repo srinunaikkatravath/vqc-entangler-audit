@@ -1,0 +1,31 @@
+dataset,nq,method,category,budget,n_seeds,mean_nfev,mean_auc,std_auc,ci95_half
+ionosphere,6,0-CNOT Unentangled,Quantum Model,0,10,500,0.8186,0.0722,0.0517
+ionosphere,6,Full Ring,Quantum Model,6,10,500,0.8614,0.0594,0.0425
+ionosphere,6,Greedy Forward Growth,Quantum Model,3,10,10750,0.8564,0.0609,0.0436
+ionosphere,6,LOGO Pruning,Quantum Model,3,10,1000,0.862,0.0717,0.0513
+ionosphere,6,Linear Chain,Quantum Model,5,10,500,0.8646,0.0655,0.0468
+ionosphere,6,Logistic Regression,Classical Baseline,6,10,0,0.8327,0.0488,0.0349
+ionosphere,6,MLP (16 Hidden),Classical Baseline,6,10,0,0.9433,0.0318,0.0228
+ionosphere,6,Matched Random Search,Quantum Model,3,10,10750,0.851,0.064,0.0458
+ionosphere,6,SVM-RBF,Classical Baseline,6,10,0,0.9668,0.0224,0.0161
+ionosphere,6,XGBoost,Classical Baseline,6,10,0,0.97,0.0115,0.0082
+sonar,6,0-CNOT Unentangled,Quantum Model,0,10,500,0.8218,0.0529,0.0378
+sonar,6,Full Ring,Quantum Model,6,10,500,0.8114,0.0444,0.0317
+sonar,6,Greedy Forward Growth,Quantum Model,3,10,10750,0.8191,0.0544,0.0389
+sonar,6,LOGO Pruning,Quantum Model,3,10,1000,0.8198,0.0632,0.0452
+sonar,6,Linear Chain,Quantum Model,5,10,500,0.8061,0.0366,0.0262
+sonar,6,Logistic Regression,Classical Baseline,6,10,0,0.8095,0.0593,0.0424
+sonar,6,MLP (16 Hidden),Classical Baseline,6,10,0,0.8157,0.0563,0.0403
+sonar,6,Matched Random Search,Quantum Model,3,10,10750,0.8207,0.0535,0.0383
+sonar,6,SVM-RBF,Classical Baseline,6,10,0,0.8191,0.0516,0.0369
+sonar,6,XGBoost,Classical Baseline,6,10,0,0.7966,0.0726,0.0519
+synthetic,6,0-CNOT Unentangled,Quantum Model,0,10,500,0.527,0.0655,0.0468
+synthetic,6,Full Ring,Quantum Model,6,10,500,0.8795,0.0601,0.043
+synthetic,6,Greedy Forward Growth,Quantum Model,3,10,10750,0.8243,0.1017,0.0728
+synthetic,6,LOGO Pruning,Quantum Model,3,10,1000,0.7648,0.0517,0.037
+synthetic,6,Linear Chain,Quantum Model,5,10,500,0.8721,0.056,0.04
+synthetic,6,Logistic Regression,Classical Baseline,6,10,0,0.5275,0.0755,0.054
+synthetic,6,MLP (16 Hidden),Classical Baseline,6,10,0,0.861,0.0619,0.0443
+synthetic,6,Matched Random Search,Quantum Model,3,10,10750,0.7378,0.1166,0.0834
+synthetic,6,SVM-RBF,Classical Baseline,6,10,0,0.9486,0.052,0.0372
+synthetic,6,XGBoost,Classical Baseline,6,10,0,0.8583,0.0542,0.0388

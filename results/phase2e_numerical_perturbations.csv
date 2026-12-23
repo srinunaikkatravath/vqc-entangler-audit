@@ -1,0 +1,9 @@
+mask_name,mask_str,active_cnots,max_abs_diff_from_full,causally_distinct_from_full
+Full_8CNOT,11111111,8,0.0,False
+Cut_Edge1_Only,10111111,7,1.308523855497682,True
+Cut_Edge3_Only,11101111,7,2.7755575615628914e-16,False
+Cut_Layer0_Edges1and3,10101111,6,1.308523855497682,True
+L1Cut_4CNOT,11110000,4,0.7461281566969464,True
+L1Cut_Cut_Edge1,10110000,3,0.7482718094224936,True
+L1Cut_Cut_Edge3,11100000,3,1.1389836285659662,True
+L1Cut_Cut_Edges1and3,10100000,2,1.138983628565966,True

@@ -1,0 +1,36 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+paper/extracted_full_text.txt
+.pytest_cache/
+
+# Matplotlib & System Caches
+.matplotlib/
+.mplcache/
+.scikit_learn_data/
+*.log
+
+# Office Temp Files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Backups & Archives
+Overleaf_Project_VQC_backup.zip
+*.bak
+*.swp
+
+# Binaries
+bin/
+*.exe
+
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+pass_type,optimization_level,total_gates,cnot_count,ops_breakdown,prunes_dead_cnots
+transpile_level_0,0,37,8,"{'rz': 16, 'ry': 12, 'cx': 8, 'measure': 1}",False
+transpile_level_1,1,17,8,"{'u3': 8, 'cx': 8, 'measure': 1}",False
+transpile_level_2,2,17,8,"{'u3': 8, 'cx': 8, 'measure': 1}",False
+transpile_level_3,3,17,8,"{'u3': 8, 'cx': 8, 'measure': 1}",False
+dag_ancestral_causal_cone,N/A,28,6,ancestral ops: 28,True

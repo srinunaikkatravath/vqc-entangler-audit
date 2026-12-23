@@ -1,0 +1,4 @@
+nq,method,budget_k,precision_mean,precision_std,precision_ci95_half,recall_mean,recall_std,recall_ci95_half,exact_match_rate
+6,Greedy Forward Growth,3,0.8333,0.2357,0.1686,0.8333,0.2357,0.1686,0.6
+6,Matched Random Search,3,0.5333,0.2331,0.1667,0.5333,0.2331,0.1667,0.1
+6,LOGO Pruning,3,0.6667,0.0,0.0,0.6667,0.0,0.0,0.0

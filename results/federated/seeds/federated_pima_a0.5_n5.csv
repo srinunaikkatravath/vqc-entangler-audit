@@ -1,0 +1,5 @@
+Model,CNOTs,accuracy,precision,recall,Recall_Retention_%,f1,roc_auc,TreeSHAP_rho,Brier_Uncalib,Brier_Calib,demographic_parity_gap
+Standard FedAvg VQC (Baseline),8,0.7662,0.6324,0.7963,100.0,0.7049,0.8444,1.0,0.1943,0.1562,0.3636
+Fed-Magnitude Pruning (20%),8,0.513,0.3939,0.7222,90.69,0.5098,0.6431,0.8,0.2297,0.2238,0.1948
+SA-FedAvg Standard Surgery,4,0.6169,0.4528,0.4444,55.81,0.4486,0.5394,-0.4,0.2333,0.2266,0.4026
+SA-FedAvg Mild Soft Surgery (Ours),6,0.7662,0.6324,0.7963,100.0,0.7049,0.8441,0.8,0.1937,0.1583,0.3636

@@ -1,0 +1,57 @@
+experiment:
+  name: "smoke_test"
+  description: "Rapid single-round smoke test for SA-FedAvg pipeline"
+
+reproducibility:
+  seed: 42
+  seeds: [42]
+
+data:
+  dataset_name: "pima"
+  alpha: 0.5
+  noise_rate: 0.05
+  min_samples_per_class: 3
+  test_size: 0.2
+  val_size: 0.2
+  federated_preprocessing: false
+
+model:
+  n_qubits: 4
+  n_layers: 2
+  ansatz_type: "HardwareEfficientAnsatz"
+  rotation_gate: "Y"
+  kappa: 1.0
+  measurement: "PauliZ_0"
+
+training:
+  lambda_reg: 1.0e-4
+  w_pos_min: 1.0
+  w_pos_max: 1.8
+
+optimizer:
+  name: "COBYLA"
+  rhobeg: 0.2
+  tol: 1.0e-3
+  min_iter: 30
+
+federated:
+  num_clients: 3
+  rounds: 1
+  local_epochs: 5
+  finetune_epochs: 5
+  round_surgery: 1
+  consensus_threshold: 0.5
+
+surgery:
+  mode: "mild"
+  layer_scoring: "composite"
+
+calibration:
+  method: "isotonic"
+  clip_out_of_bounds: true
+
+explainability:
+  surrogate: "xgboost"
+  n_estimators: 10
+  max_depth: 2
+  learning_rate: 0.1

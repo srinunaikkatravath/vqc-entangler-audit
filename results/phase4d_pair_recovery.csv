@@ -1,0 +1,5 @@
+method,budget_k,precision_mean,precision_std,recall_mean,recall_std,exact_match_rate,prec_ci95_half,rec_ci95_half
+Greedy Forward,2,1.0,0.0,1.0,0.0,1.0,0.0,0.0
+Greedy Forward,4,0.55,0.0805,1.0,0.0,0.0,0.0576,0.0
+Matched Random Search,2,0.85,0.2415,0.85,0.2415,0.7,0.1728,0.1728
+Matched Random Search,4,0.5833,0.0878,1.0,0.0,0.0,0.0628,0.0

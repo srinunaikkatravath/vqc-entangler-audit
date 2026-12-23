@@ -1,0 +1,58 @@
+experiment:
+  name: "sa_fedavg_default"
+  description: "Surgery-Aware Federated Averaging on 4-qubit VQC"
+
+reproducibility:
+  seed: 42
+  seeds: [42, 123, 999, 101, 777]  # 5 debug seeds
+
+data:
+  dataset_name: "pima"
+  alpha: 0.5                  # Dirichlet concentration parameter
+  noise_rate: 0.05            # Symmetric clinical label noise rate eta
+  min_samples_per_class: 3    # Minimum samples per class per client
+  test_size: 0.2              # Global test split fraction
+  val_size: 0.2               # Local validation split fraction
+  federated_preprocessing: false  # Centralized vs federated preprocessing toggle
+
+model:
+  n_qubits: 4                 # Number of quantum wires
+  n_layers: 2                 # Number of variational layers
+  ansatz_type: "HardwareEfficientAnsatz"
+  rotation_gate: "Y"          # Angle embedding axis (plain Ry(x), x in [0, pi])
+  feature_range: [0.0, 3.141592653589793] # Locked encoding: [0, pi]
+  kappa: 1.0                  # Sigmoid scaling factor
+  measurement: "PauliZ_0"     # Expectation wire
+
+training:
+  lambda_reg: 1.0e-4          # L2 parameter regularization weight
+  w_pos_min: 1.0              # Minimum positive class weight multiplier
+  w_pos_max: 1.8              # Maximum positive class weight cap
+
+optimizer:
+  name: "COBYLA"
+  rhobeg: 0.2
+  tol: 1.0e-3
+  min_iter: 30
+
+federated:
+  num_clients: 5              # Number of hospital silos (K)
+  rounds: 6                   # Number of federated communication rounds (R)
+  local_epochs: 50            # Local COBYLA iterations per round (E)
+  finetune_epochs: 25         # Local fine-tuning iterations post-surgery (E_ft)
+  round_surgery: 1            # Communication round index to execute surgery
+  consensus_threshold: 0.5    # Majority voting consensus threshold gamma
+
+surgery:
+  mode: "mild"                # "mild", "standard", or null
+  layer_scoring: "composite"  # "composite", "magnitude_only", "entropy_only"
+
+calibration:
+  method: "isotonic"
+  clip_out_of_bounds: true
+
+explainability:
+  surrogate: "xgboost"
+  n_estimators: 100
+  max_depth: 3
+  learning_rate: 0.05

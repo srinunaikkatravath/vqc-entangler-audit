@@ -1,0 +1,3 @@
+metric,n_seeds,n_comparisons,mean,ci95_half,std,description
+pairwise_kendall_tau,5,10,0.6667,0.159,0.2222,Pairwise Kendall rank correlation across 5 federated seeds
+top2_feature_overlap,5,10,0.6,0.1508,0.2108,Pairwise top-2 feature overlap proportion across 5 federated seeds

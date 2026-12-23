@@ -1,0 +1,13 @@
+dataset,budget,modal_mask_int,modal_mask_str,mode_frequency,unique_masks_count
+synthetic_interaction,7,247,11110111,3/10 (30.0%),5
+synthetic_interaction,6,189,10111101,4/10 (40.0%),5
+synthetic_interaction,5,173,10101101,5/10 (50.0%),4
+synthetic_interaction,4,165,10100101,7/10 (70.0%),3
+synthetic_interaction,3,164,10100100,3/10 (30.0%),5
+synthetic_interaction,2,160,10100000,9/10 (90.0%),2
+ionosphere,7,223,11011111,4/10 (40.0%),5
+ionosphere,6,159,10011111,3/10 (30.0%),8
+ionosphere,5,31,00011111,3/10 (30.0%),8
+ionosphere,4,15,00001111,2/10 (20.0%),9
+ionosphere,3,22,00010110,2/10 (20.0%),9
+ionosphere,2,33,00100001,2/10 (20.0%),7

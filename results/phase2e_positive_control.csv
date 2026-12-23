@@ -1,0 +1,321 @@
+task,seed,model,roc_auc,accuracy
+xor,42,Logistic Regression,0.4362824675324676,0.47
+xor,42,Classical MLP (16 hidden),0.9715909090909091,0.89
+xor,42,XGBoost,0.9898538961038961,0.98
+xor,42,0-CNOT (Single Z0),0.4301948051948052,0.56
+xor,42,Ring-CNOT (Single Z0),0.9910714285714286,0.94
+xor,42,Linear-CNOT (Single Z0),0.9995941558441559,0.99
+xor,42,Ring-CNOT (All-Z Mean),0.8912337662337663,0.75
+xor,42,Ring-CNOT (Re-uploading),0.9987824675324676,0.95
+xor,123,Logistic Regression,0.42352468887996786,0.43
+xor,123,Classical MLP (16 hidden),0.9365716579686872,0.87
+xor,123,XGBoost,0.9951826575672421,0.99
+xor,123,0-CNOT (Single Z0),0.4877559213167402,0.5
+xor,123,Ring-CNOT (Single Z0),0.9365716579686872,0.83
+xor,123,Linear-CNOT (Single Z0),0.9987956643918106,0.99
+xor,123,Ring-CNOT (All-Z Mean),0.8651144118827779,0.75
+xor,123,Ring-CNOT (Re-uploading),0.8542753914090727,0.71
+xor,999,Logistic Regression,0.4351999999999999,0.44
+xor,999,Classical MLP (16 hidden),0.9364,0.86
+xor,999,XGBoost,1.0,1.0
+xor,999,0-CNOT (Single Z0),0.4948,0.5
+xor,999,Ring-CNOT (Single Z0),1.0,0.93
+xor,999,Linear-CNOT (Single Z0),0.9992,0.95
+xor,999,Ring-CNOT (All-Z Mean),0.8251999999999999,0.71
+xor,999,Ring-CNOT (Re-uploading),0.998,0.95
+xor,101,Logistic Regression,0.5796868727418708,0.59
+xor,101,Classical MLP (16 hidden),0.95343235648334,0.89
+xor,101,XGBoost,0.9991971095945404,0.98
+xor,101,0-CNOT (Single Z0),0.42272179847450825,0.45
+xor,101,Ring-CNOT (Single Z0),0.9967884383781613,0.95
+xor,101,Linear-CNOT (Single Z0),0.9987956643918106,0.97
+xor,101,Ring-CNOT (All-Z Mean),0.9257326374949819,0.76
+xor,101,Ring-CNOT (Re-uploading),0.9991971095945404,0.98
+xor,777,Logistic Regression,0.613041613041613,0.62
+xor,777,Classical MLP (16 hidden),0.9682539682539684,0.89
+xor,777,XGBoost,0.9987129987129987,0.97
+xor,777,0-CNOT (Single Z0),0.4534534534534535,0.44
+xor,777,Ring-CNOT (Single Z0),0.9854139854139854,0.94
+xor,777,Linear-CNOT (Single Z0),0.9897039897039898,0.95
+xor,777,Ring-CNOT (All-Z Mean),0.8936078936078936,0.81
+xor,777,Ring-CNOT (Re-uploading),0.9716859716859718,0.86
+xor,12,Logistic Regression,0.5515151515151515,0.58
+xor,12,Classical MLP (16 hidden),0.877979797979798,0.76
+xor,12,XGBoost,0.9701010101010101,0.96
+xor,12,0-CNOT (Single Z0),0.4682828282828283,0.47
+xor,12,Ring-CNOT (Single Z0),0.9898989898989898,0.95
+xor,12,Linear-CNOT (Single Z0),0.9931313131313131,0.98
+xor,12,Ring-CNOT (All-Z Mean),0.9377777777777778,0.85
+xor,12,Ring-CNOT (Re-uploading),0.9919191919191919,0.96
+xor,34,Logistic Regression,0.4913965586234494,0.51
+xor,34,Classical MLP (16 hidden),0.9515806322529011,0.81
+xor,34,XGBoost,1.0,1.0
+xor,34,0-CNOT (Single Z0),0.5150060024009604,0.5
+xor,34,Ring-CNOT (Single Z0),0.9459783913565426,0.84
+xor,34,Linear-CNOT (Single Z0),0.9975990396158464,0.95
+xor,34,Ring-CNOT (All-Z Mean),0.7843137254901961,0.63
+xor,34,Ring-CNOT (Re-uploading),0.9587835134053622,0.86
+xor,56,Logistic Regression,0.6125252525252525,0.6
+xor,56,Classical MLP (16 hidden),0.9410101010101011,0.83
+xor,56,XGBoost,1.0,1.0
+xor,56,0-CNOT (Single Z0),0.5066666666666666,0.55
+xor,56,Ring-CNOT (Single Z0),0.9802020202020201,0.93
+xor,56,Linear-CNOT (Single Z0),0.9995959595959596,0.99
+xor,56,Ring-CNOT (All-Z Mean),0.949090909090909,0.84
+xor,56,Ring-CNOT (Re-uploading),0.9983838383838384,0.93
+xor,78,Logistic Regression,0.458989898989899,0.56
+xor,78,Classical MLP (16 hidden),0.9503030303030303,0.89
+xor,78,XGBoost,0.9951515151515151,0.99
+xor,78,0-CNOT (Single Z0),0.48444444444444446,0.52
+xor,78,Ring-CNOT (Single Z0),0.9802020202020202,0.86
+xor,78,Linear-CNOT (Single Z0),0.9781818181818182,0.85
+xor,78,Ring-CNOT (All-Z Mean),0.8222222222222222,0.69
+xor,78,Ring-CNOT (Re-uploading),0.972929292929293,0.86
+xor,90,Logistic Regression,0.6025641025641025,0.59
+xor,90,Classical MLP (16 hidden),0.9170673076923076,0.81
+xor,90,XGBoost,0.9971955128205129,0.96
+xor,90,0-CNOT (Single Z0),0.6310096153846153,0.54
+xor,90,Ring-CNOT (Single Z0),0.999198717948718,0.98
+xor,90,Linear-CNOT (Single Z0),0.9995993589743589,0.98
+xor,90,Ring-CNOT (All-Z Mean),0.9238782051282051,0.82
+xor,90,Ring-CNOT (Re-uploading),0.999198717948718,0.98
+xor,111,Logistic Regression,0.4549819927971189,0.53
+xor,111,Classical MLP (16 hidden),0.958783513405362,0.89
+xor,111,XGBoost,0.9963985594237695,0.97
+xor,111,0-CNOT (Single Z0),0.46418567426970786,0.48
+xor,111,Ring-CNOT (Single Z0),0.9951980792316927,0.93
+xor,111,Linear-CNOT (Single Z0),0.9975990396158463,0.97
+xor,111,Ring-CNOT (All-Z Mean),0.9391756702681072,0.8
+xor,111,Ring-CNOT (Re-uploading),0.9995998399359743,0.95
+xor,222,Logistic Regression,0.5882596114096734,0.6
+xor,222,Classical MLP (16 hidden),0.9202149648615131,0.84
+xor,222,XGBoost,0.9991732120711038,0.96
+xor,222,0-CNOT (Single Z0),0.537825547747003,0.5
+xor,222,Ring-CNOT (Single Z0),0.9342703596527491,0.85
+xor,222,Linear-CNOT (Single Z0),0.9958660603555187,0.92
+xor,222,Ring-CNOT (All-Z Mean),0.825961140967342,0.67
+xor,222,Ring-CNOT (Re-uploading),0.9847044233154196,0.93
+xor,333,Logistic Regression,0.5050020008003202,0.52
+xor,333,Classical MLP (16 hidden),0.9483793517406963,0.87
+xor,333,XGBoost,1.0,0.96
+xor,333,0-CNOT (Single Z0),0.5254101640656262,0.5
+xor,333,Ring-CNOT (Single Z0),0.9939975990396158,0.98
+xor,333,Linear-CNOT (Single Z0),0.9935974389755902,0.95
+xor,333,Ring-CNOT (All-Z Mean),0.8235294117647057,0.74
+xor,333,Ring-CNOT (Re-uploading),0.9991996798719488,0.94
+xor,444,Logistic Regression,0.513405362144858,0.56
+xor,444,Classical MLP (16 hidden),0.9747899159663865,0.89
+xor,444,XGBoost,0.9959983993597439,0.99
+xor,444,0-CNOT (Single Z0),0.49579831932773105,0.51
+xor,444,Ring-CNOT (Single Z0),0.9675870348139256,0.88
+xor,444,Linear-CNOT (Single Z0),0.9971988795518207,0.98
+xor,444,Ring-CNOT (All-Z Mean),0.818327330932373,0.67
+xor,444,Ring-CNOT (Re-uploading),0.9899959983993598,0.94
+xor,555,Logistic Regression,0.4804040404040404,0.46
+xor,555,Classical MLP (16 hidden),0.9143434343434343,0.83
+xor,555,XGBoost,0.9995959595959596,0.97
+xor,555,0-CNOT (Single Z0),0.3745454545454545,0.45
+xor,555,Ring-CNOT (Single Z0),0.9515151515151515,0.85
+xor,555,Linear-CNOT (Single Z0),0.9967676767676767,0.99
+xor,555,Ring-CNOT (All-Z Mean),0.8759595959595959,0.82
+xor,555,Ring-CNOT (Re-uploading),0.9765656565656566,0.91
+xor,666,Logistic Regression,0.5293865293865294,0.47
+xor,666,Classical MLP (16 hidden),0.9154869154869155,0.79
+xor,666,XGBoost,0.9995709995709996,0.99
+xor,666,0-CNOT (Single Z0),0.5448305448305449,0.56
+xor,666,Ring-CNOT (Single Z0),0.9982839982839983,0.96
+xor,666,Linear-CNOT (Single Z0),1.0,0.94
+xor,666,Ring-CNOT (All-Z Mean),0.9141999141999142,0.75
+xor,666,Ring-CNOT (Re-uploading),0.960960960960961,0.87
+xor,778,Logistic Regression,0.4055487556099552,0.39
+xor,778,Classical MLP (16 hidden),0.9689922480620154,0.9
+xor,778,XGBoost,0.9987760097919216,0.98
+xor,778,0-CNOT (Single Z0),0.3688290493676051,0.47
+xor,778,Ring-CNOT (Single Z0),0.303141574867401,0.56
+xor,778,Linear-CNOT (Single Z0),0.9975520195838433,0.96
+xor,778,Ring-CNOT (All-Z Mean),0.9249286005711954,0.85
+xor,778,Ring-CNOT (Re-uploading),0.9959200326397388,0.97
+xor,888,Logistic Regression,0.4969987995198079,0.5
+xor,888,Classical MLP (16 hidden),0.9567827130852341,0.9
+xor,888,XGBoost,0.9983993597438976,0.97
+xor,888,0-CNOT (Single Z0),0.5094037615046019,0.47
+xor,888,Ring-CNOT (Single Z0),0.9911964785914367,0.91
+xor,888,Linear-CNOT (Single Z0),0.9943977591036415,0.93
+xor,888,Ring-CNOT (All-Z Mean),0.9175670268107243,0.83
+xor,888,Ring-CNOT (Re-uploading),0.987595038015206,0.92
+xor,998,Logistic Regression,0.4387175324675324,0.42
+xor,998,Classical MLP (16 hidden),0.9557629870129869,0.87
+xor,998,XGBoost,1.0,1.0
+xor,998,0-CNOT (Single Z0),0.6323051948051948,0.64
+xor,998,Ring-CNOT (Single Z0),1.0,0.98
+xor,998,Linear-CNOT (Single Z0),1.0,1.0
+xor,998,Ring-CNOT (All-Z Mean),0.992288961038961,0.94
+xor,998,Ring-CNOT (Re-uploading),0.9979707792207793,0.91
+xor,1000,Logistic Regression,0.4324,0.47
+xor,1000,Classical MLP (16 hidden),0.9196,0.78
+xor,1000,XGBoost,0.9958,0.99
+xor,1000,0-CNOT (Single Z0),0.5339999999999999,0.51
+xor,1000,Ring-CNOT (Single Z0),0.9916,0.92
+xor,1000,Linear-CNOT (Single Z0),0.9892,0.91
+xor,1000,Ring-CNOT (All-Z Mean),0.9376,0.86
+xor,1000,Ring-CNOT (Re-uploading),0.8652,0.76
+interaction,42,Logistic Regression,0.4362824675324676,0.47
+interaction,42,Classical MLP (16 hidden),0.9549512987012987,0.89
+interaction,42,XGBoost,0.9898538961038962,0.98
+interaction,42,0-CNOT (Single Z0),0.43019480519480513,0.56
+interaction,42,Ring-CNOT (Single Z0),0.9882305194805194,0.92
+interaction,42,Linear-CNOT (Single Z0),0.9991883116883117,0.92
+interaction,42,Ring-CNOT (All-Z Mean),0.9642857142857143,0.87
+interaction,42,Ring-CNOT (Re-uploading),0.9906655844155845,0.91
+interaction,123,Logistic Regression,0.42352468887996786,0.43
+interaction,123,Classical MLP (16 hidden),0.9450020072260137,0.86
+interaction,123,XGBoost,0.9951826575672421,0.99
+interaction,123,0-CNOT (Single Z0),0.4937775993576877,0.51
+interaction,123,Ring-CNOT (Single Z0),0.9927739863508631,0.93
+interaction,123,Linear-CNOT (Single Z0),0.9987956643918106,0.97
+interaction,123,Ring-CNOT (All-Z Mean),0.7784022480931353,0.69
+interaction,123,Ring-CNOT (Re-uploading),0.9867523083099158,0.92
+interaction,999,Logistic Regression,0.43520000000000003,0.44
+interaction,999,Classical MLP (16 hidden),0.9403999999999999,0.84
+interaction,999,XGBoost,1.0,1.0
+interaction,999,0-CNOT (Single Z0),0.4935999999999999,0.5
+interaction,999,Ring-CNOT (Single Z0),0.9984000000000001,0.94
+interaction,999,Linear-CNOT (Single Z0),0.9992,0.95
+interaction,999,Ring-CNOT (All-Z Mean),0.7888,0.68
+interaction,999,Ring-CNOT (Re-uploading),0.9964000000000001,0.89
+interaction,101,Logistic Regression,0.5796868727418708,0.59
+interaction,101,Classical MLP (16 hidden),0.9040545965475713,0.8
+interaction,101,XGBoost,0.9991971095945404,0.98
+interaction,101,0-CNOT (Single Z0),0.4235246888799679,0.43
+interaction,101,Ring-CNOT (Single Z0),0.9995985547972702,0.98
+interaction,101,Linear-CNOT (Single Z0),0.9987956643918106,0.88
+interaction,101,Ring-CNOT (All-Z Mean),0.8723404255319148,0.72
+interaction,101,Ring-CNOT (Re-uploading),0.9967884383781613,0.97
+interaction,777,Logistic Regression,0.6130416130416131,0.62
+interaction,777,Classical MLP (16 hidden),0.9643929643929644,0.89
+interaction,777,XGBoost,0.9987129987129987,0.97
+interaction,777,0-CNOT (Single Z0),0.45388245388245385,0.44
+interaction,777,Ring-CNOT (Single Z0),0.9841269841269841,0.94
+interaction,777,Linear-CNOT (Single Z0),0.9897039897039897,0.95
+interaction,777,Ring-CNOT (All-Z Mean),0.8657228657228657,0.77
+interaction,777,Ring-CNOT (Re-uploading),0.9721149721149721,0.93
+interaction,12,Logistic Regression,0.5515151515151515,0.58
+interaction,12,Classical MLP (16 hidden),0.8456565656565657,0.73
+interaction,12,XGBoost,0.9701010101010101,0.96
+interaction,12,0-CNOT (Single Z0),0.46828282828282825,0.43
+interaction,12,Ring-CNOT (Single Z0),0.9959595959595959,0.96
+interaction,12,Linear-CNOT (Single Z0),0.9931313131313132,0.98
+interaction,12,Ring-CNOT (All-Z Mean),0.7826262626262626,0.76
+interaction,12,Ring-CNOT (Re-uploading),0.9923232323232323,0.95
+interaction,34,Logistic Regression,0.49139655862344933,0.51
+interaction,34,Classical MLP (16 hidden),0.9439775910364145,0.82
+interaction,34,XGBoost,1.0,1.0
+interaction,34,0-CNOT (Single Z0),0.522609043617447,0.51
+interaction,34,Ring-CNOT (Single Z0),0.9859943977591037,0.89
+interaction,34,Linear-CNOT (Single Z0),0.9975990396158464,0.95
+interaction,34,Ring-CNOT (All-Z Mean),0.7795118047218887,0.7
+interaction,34,Ring-CNOT (Re-uploading),0.9923969587835134,0.96
+interaction,56,Logistic Regression,0.6125252525252525,0.6
+interaction,56,Classical MLP (16 hidden),0.8755555555555556,0.77
+interaction,56,XGBoost,1.0,1.0
+interaction,56,0-CNOT (Single Z0),0.49939393939393933,0.56
+interaction,56,Ring-CNOT (Single Z0),0.983838383838384,0.9
+interaction,56,Linear-CNOT (Single Z0),0.9995959595959596,0.93
+interaction,56,Ring-CNOT (All-Z Mean),0.9309090909090909,0.81
+interaction,56,Ring-CNOT (Re-uploading),0.9256565656565656,0.78
+interaction,78,Logistic Regression,0.458989898989899,0.56
+interaction,78,Classical MLP (16 hidden),0.9604040404040404,0.89
+interaction,78,XGBoost,0.9951515151515151,0.99
+interaction,78,0-CNOT (Single Z0),0.484040404040404,0.55
+interaction,78,Ring-CNOT (Single Z0),0.9806060606060606,0.86
+interaction,78,Linear-CNOT (Single Z0),0.9781818181818182,0.88
+interaction,78,Ring-CNOT (All-Z Mean),0.8565656565656566,0.76
+interaction,78,Ring-CNOT (Re-uploading),0.8856565656565656,0.76
+interaction,90,Logistic Regression,0.6025641025641026,0.59
+interaction,90,Classical MLP (16 hidden),0.9411057692307693,0.82
+interaction,90,XGBoost,0.9971955128205128,0.96
+interaction,90,0-CNOT (Single Z0),0.6286057692307693,0.56
+interaction,90,Ring-CNOT (Single Z0),0.9971955128205128,0.92
+interaction,90,Linear-CNOT (Single Z0),0.9995993589743589,0.99
+interaction,90,Ring-CNOT (All-Z Mean),0.9166666666666666,0.8
+interaction,90,Ring-CNOT (Re-uploading),0.9859775641025641,0.89
+interaction,111,Logistic Regression,0.4549819927971188,0.53
+interaction,111,Classical MLP (16 hidden),0.9171668667466987,0.81
+interaction,111,XGBoost,0.9963985594237695,0.97
+interaction,111,0-CNOT (Single Z0),0.4485794317727091,0.49
+interaction,111,Ring-CNOT (Single Z0),0.9871948779511804,0.9
+interaction,111,Linear-CNOT (Single Z0),0.9975990396158464,0.97
+interaction,111,Ring-CNOT (All-Z Mean),0.9163665466186475,0.82
+interaction,111,Ring-CNOT (Re-uploading),0.9991996798719488,0.98
+interaction,222,Logistic Regression,0.5882596114096734,0.6
+interaction,222,Classical MLP (16 hidden),0.8875568416701116,0.8
+interaction,222,XGBoost,0.9991732120711039,0.96
+interaction,222,0-CNOT (Single Z0),0.5374121537825548,0.51
+interaction,222,Ring-CNOT (Single Z0),0.9557668458040511,0.87
+interaction,222,Linear-CNOT (Single Z0),0.9958660603555188,0.92
+interaction,222,Ring-CNOT (All-Z Mean),0.9090533278214139,0.84
+interaction,222,Ring-CNOT (Re-uploading),0.9495659363373294,0.87
+interaction,333,Logistic Regression,0.5050020008003202,0.52
+interaction,333,Classical MLP (16 hidden),0.9315726290516205,0.82
+interaction,333,XGBoost,1.0,0.96
+interaction,333,0-CNOT (Single Z0),0.5254101640656262,0.5
+interaction,333,Ring-CNOT (Single Z0),0.9911964785914366,0.98
+interaction,333,Linear-CNOT (Single Z0),0.9919967987194878,0.95
+interaction,333,Ring-CNOT (All-Z Mean),0.7927170868347339,0.74
+interaction,333,Ring-CNOT (Re-uploading),0.9935974389755903,0.94
+interaction,444,Logistic Regression,0.513405362144858,0.56
+interaction,444,Classical MLP (16 hidden),0.959983993597439,0.87
+interaction,444,XGBoost,0.9959983993597439,0.99
+interaction,444,0-CNOT (Single Z0),0.49379751900760305,0.51
+interaction,444,Ring-CNOT (Single Z0),0.9903961584633854,0.94
+interaction,444,Linear-CNOT (Single Z0),0.9971988795518207,0.98
+interaction,444,Ring-CNOT (All-Z Mean),0.9775910364145659,0.87
+interaction,444,Ring-CNOT (Re-uploading),0.9851940776310524,0.92
+interaction,555,Logistic Regression,0.4804040404040404,0.46
+interaction,555,Classical MLP (16 hidden),0.8048484848484848,0.74
+interaction,555,XGBoost,0.9995959595959596,0.97
+interaction,555,0-CNOT (Single Z0),0.37575757575757573,0.44
+interaction,555,Ring-CNOT (Single Z0),0.9963636363636363,0.96
+interaction,555,Linear-CNOT (Single Z0),0.9967676767676767,0.99
+interaction,555,Ring-CNOT (All-Z Mean),0.8125252525252525,0.72
+interaction,555,Ring-CNOT (Re-uploading),0.9874747474747475,0.95
+interaction,666,Logistic Regression,0.5293865293865293,0.47
+interaction,666,Classical MLP (16 hidden),0.9510939510939511,0.87
+interaction,666,XGBoost,0.9995709995709996,0.99
+interaction,666,0-CNOT (Single Z0),0.46932646932646926,0.54
+interaction,666,Ring-CNOT (Single Z0),0.9991419991419992,0.97
+interaction,666,Linear-CNOT (Single Z0),1.0,0.98
+interaction,666,Ring-CNOT (All-Z Mean),0.6962676962676961,0.63
+interaction,666,Ring-CNOT (Re-uploading),0.9935649935649935,0.87
+interaction,778,Logistic Regression,0.40554875560995507,0.39
+interaction,778,Classical MLP (16 hidden),0.9808241534067728,0.9
+interaction,778,XGBoost,0.9987760097919217,0.98
+interaction,778,0-CNOT (Single Z0),0.368829049367605,0.46
+interaction,778,Ring-CNOT (Single Z0),1.0,0.99
+interaction,778,Linear-CNOT (Single Z0),0.9979600163198694,0.95
+interaction,778,Ring-CNOT (All-Z Mean),0.909016727866177,0.73
+interaction,778,Ring-CNOT (Re-uploading),0.996328029375765,0.97
+interaction,888,Logistic Regression,0.49699879951980785,0.5
+interaction,888,Classical MLP (16 hidden),0.9711884753901561,0.92
+interaction,888,XGBoost,0.9983993597438975,0.97
+interaction,888,0-CNOT (Single Z0),0.5094037615046019,0.47
+interaction,888,Ring-CNOT (Single Z0),0.9895958383353342,0.9
+interaction,888,Linear-CNOT (Single Z0),0.9939975990396158,0.9
+interaction,888,Ring-CNOT (All-Z Mean),0.7855142056822728,0.65
+interaction,888,Ring-CNOT (Re-uploading),0.9939975990396158,0.91
+interaction,998,Logistic Regression,0.4387175324675325,0.42
+interaction,998,Classical MLP (16 hidden),0.9606331168831169,0.87
+interaction,998,XGBoost,1.0,1.0
+interaction,998,0-CNOT (Single Z0),0.6318993506493505,0.62
+interaction,998,Ring-CNOT (Single Z0),1.0,0.98
+interaction,998,Linear-CNOT (Single Z0),1.0,1.0
+interaction,998,Ring-CNOT (All-Z Mean),0.8782467532467533,0.69
+interaction,998,Ring-CNOT (Re-uploading),0.9983766233766234,0.91
+interaction,1000,Logistic Regression,0.43239999999999995,0.47
+interaction,1000,Classical MLP (16 hidden),0.9372,0.8
+interaction,1000,XGBoost,0.9958,0.99
+interaction,1000,0-CNOT (Single Z0),0.534,0.52
+interaction,1000,Ring-CNOT (Single Z0),0.9928,0.91
+interaction,1000,Linear-CNOT (Single Z0),0.9876,0.92
+interaction,1000,Ring-CNOT (All-Z Mean),0.8539999999999999,0.78
+interaction,1000,Ring-CNOT (Re-uploading),0.9687999999999999,0.85

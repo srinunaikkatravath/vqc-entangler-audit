@@ -1,0 +1,6 @@
+Model,CNOTs,accuracy,precision,recall,specificity,Recall_Retention_%,f1,mcc,roc_auc,auprc,sens_at_90_spec,TreeSHAP_rho,ece,Brier_Uncalib,Brier_Calib,demographic_parity_gap
+Trivial All-Positive Predictor,0,0.3506,0.3506,1.0,0.0,131.7,0.5192,0.0,0.5,0.3506,0.0,0.0,0.6494,0.6494,0.6494,0.0
+Standard FedAvg VQC (Baseline),8,0.6429,0.494,0.7593,0.58,100.0,0.5985,0.3248,0.7396,0.5764,0.3148,1.0,0.131,0.2186,0.2118,0.2804
+Fed-Magnitude Pruning (20%),8,0.6429,0.4946,0.8519,0.53,112.2,0.6259,0.3726,0.7363,0.5614,0.2037,0.8,0.1022,0.2171,0.2102,0.265
+SA-FedAvg Standard Surgery,4,0.6494,0.5,0.0556,0.97,7.32,0.1,0.063,0.4498,0.3639,0.1111,-0.6,0.0571,0.2304,0.2307,0.0171
+SA-FedAvg Mild Soft Surgery (Ours),6,0.6364,0.4896,0.8704,0.51,114.63,0.6267,0.3746,0.7419,0.593,0.2778,1.0,0.1207,0.2086,0.2057,0.2209

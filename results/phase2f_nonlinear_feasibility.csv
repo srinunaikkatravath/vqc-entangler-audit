@@ -1,0 +1,161 @@
+dataset,feature_set,seed,model,roc_auc
+ionosphere,PCA_4,42,Logistic Regression,0.9591304347826087
+ionosphere,PCA_4,42,Classical MLP (16 hidden),0.9121739130434783
+ionosphere,PCA_4,42,XGBoost,0.9391304347826087
+ionosphere,PCA_4,42,0-CNOT (Single Z0),0.8521739130434782
+ionosphere,PCA_4,42,Ring-CNOT (Single Z0),0.9504347826086956
+ionosphere,PCA_4,42,Linear-CNOT (Single Z0),0.8530434782608696
+ionosphere,PCA_4,42,Ring-CNOT (All-Z Mean),0.9434782608695653
+ionosphere,PCA_4,42,0-CNOT (All-Z Mean),0.9330434782608695
+ionosphere,MI_Top4,42,Logistic Regression,0.8426086956521739
+ionosphere,MI_Top4,42,Classical MLP (16 hidden),0.9147826086956522
+ionosphere,MI_Top4,42,XGBoost,0.97
+ionosphere,MI_Top4,42,0-CNOT (Single Z0),0.7800000000000001
+ionosphere,MI_Top4,42,Ring-CNOT (Single Z0),0.9778260869565217
+ionosphere,MI_Top4,42,Linear-CNOT (Single Z0),0.9765217391304348
+ionosphere,MI_Top4,42,Ring-CNOT (All-Z Mean),0.8904347826086957
+ionosphere,MI_Top4,42,0-CNOT (All-Z Mean),0.948695652173913
+ionosphere,PCA_4,123,Logistic Regression,0.7791304347826087
+ionosphere,PCA_4,123,Classical MLP (16 hidden),0.8217391304347825
+ionosphere,PCA_4,123,XGBoost,0.882608695652174
+ionosphere,PCA_4,123,0-CNOT (Single Z0),0.7182608695652174
+ionosphere,PCA_4,123,Ring-CNOT (Single Z0),0.8339130434782609
+ionosphere,PCA_4,123,Linear-CNOT (Single Z0),0.648695652173913
+ionosphere,PCA_4,123,Ring-CNOT (All-Z Mean),0.8347826086956522
+ionosphere,PCA_4,123,0-CNOT (All-Z Mean),0.7330434782608696
+ionosphere,MI_Top4,123,Logistic Regression,0.7156521739130435
+ionosphere,MI_Top4,123,Classical MLP (16 hidden),0.808695652173913
+ionosphere,MI_Top4,123,XGBoost,0.968695652173913
+ionosphere,MI_Top4,123,0-CNOT (Single Z0),0.5652173913043479
+ionosphere,MI_Top4,123,Ring-CNOT (Single Z0),0.8817391304347826
+ionosphere,MI_Top4,123,Linear-CNOT (Single Z0),0.8052173913043479
+ionosphere,MI_Top4,123,Ring-CNOT (All-Z Mean),0.8565217391304348
+ionosphere,MI_Top4,123,0-CNOT (All-Z Mean),0.8921739130434783
+ionosphere,PCA_4,999,Logistic Regression,0.84
+ionosphere,PCA_4,999,Classical MLP (16 hidden),0.7913043478260869
+ionosphere,PCA_4,999,XGBoost,0.9234782608695653
+ionosphere,PCA_4,999,0-CNOT (Single Z0),0.6191304347826088
+ionosphere,PCA_4,999,Ring-CNOT (Single Z0),0.831304347826087
+ionosphere,PCA_4,999,Linear-CNOT (Single Z0),0.6730434782608695
+ionosphere,PCA_4,999,Ring-CNOT (All-Z Mean),0.6721739130434783
+ionosphere,PCA_4,999,0-CNOT (All-Z Mean),0.8191304347826087
+ionosphere,MI_Top4,999,Logistic Regression,0.8347826086956522
+ionosphere,MI_Top4,999,Classical MLP (16 hidden),0.9269565217391305
+ionosphere,MI_Top4,999,XGBoost,0.9791304347826087
+ionosphere,MI_Top4,999,0-CNOT (Single Z0),0.7382608695652173
+ionosphere,MI_Top4,999,Ring-CNOT (Single Z0),0.9591304347826086
+ionosphere,MI_Top4,999,Linear-CNOT (Single Z0),0.87
+ionosphere,MI_Top4,999,Ring-CNOT (All-Z Mean),0.9069565217391304
+ionosphere,MI_Top4,999,0-CNOT (All-Z Mean),0.8565217391304347
+ionosphere,PCA_4,101,Logistic Regression,0.8686956521739131
+ionosphere,PCA_4,101,Classical MLP (16 hidden),0.8669565217391304
+ionosphere,PCA_4,101,XGBoost,0.8582608695652175
+ionosphere,PCA_4,101,0-CNOT (Single Z0),0.5660869565217391
+ionosphere,PCA_4,101,Ring-CNOT (Single Z0),0.831304347826087
+ionosphere,PCA_4,101,Linear-CNOT (Single Z0),0.5678260869565217
+ionosphere,PCA_4,101,Ring-CNOT (All-Z Mean),0.7356521739130434
+ionosphere,PCA_4,101,0-CNOT (All-Z Mean),0.7895652173913044
+ionosphere,MI_Top4,101,Logistic Regression,0.808695652173913
+ionosphere,MI_Top4,101,Classical MLP (16 hidden),0.8504347826086956
+ionosphere,MI_Top4,101,XGBoost,0.9930434782608695
+ionosphere,MI_Top4,101,0-CNOT (Single Z0),0.6791304347826087
+ionosphere,MI_Top4,101,Ring-CNOT (Single Z0),0.857391304347826
+ionosphere,MI_Top4,101,Linear-CNOT (Single Z0),0.9017391304347827
+ionosphere,MI_Top4,101,Ring-CNOT (All-Z Mean),0.8043478260869564
+ionosphere,MI_Top4,101,0-CNOT (All-Z Mean),0.8965217391304348
+ionosphere,PCA_4,777,Logistic Regression,0.8965217391304348
+ionosphere,PCA_4,777,Classical MLP (16 hidden),0.8026086956521739
+ionosphere,PCA_4,777,XGBoost,0.94
+ionosphere,PCA_4,777,0-CNOT (Single Z0),0.768695652173913
+ionosphere,PCA_4,777,Ring-CNOT (Single Z0),0.88
+ionosphere,PCA_4,777,Linear-CNOT (Single Z0),0.7573913043478262
+ionosphere,PCA_4,777,Ring-CNOT (All-Z Mean),0.9130434782608695
+ionosphere,PCA_4,777,0-CNOT (All-Z Mean),0.8034782608695652
+ionosphere,MI_Top4,777,Logistic Regression,0.7843478260869565
+ionosphere,MI_Top4,777,Classical MLP (16 hidden),0.8817391304347826
+ionosphere,MI_Top4,777,XGBoost,0.9321739130434782
+ionosphere,MI_Top4,777,0-CNOT (Single Z0),0.7282608695652174
+ionosphere,MI_Top4,777,Ring-CNOT (Single Z0),0.9426086956521739
+ionosphere,MI_Top4,777,Linear-CNOT (Single Z0),0.8243478260869564
+ionosphere,MI_Top4,777,Ring-CNOT (All-Z Mean),0.8573913043478262
+ionosphere,MI_Top4,777,0-CNOT (All-Z Mean),0.9121739130434783
+ionosphere,PCA_4,12,Logistic Regression,0.8591304347826088
+ionosphere,PCA_4,12,Classical MLP (16 hidden),0.7921739130434783
+ionosphere,PCA_4,12,XGBoost,0.8756521739130436
+ionosphere,PCA_4,12,0-CNOT (Single Z0),0.7086956521739131
+ionosphere,PCA_4,12,Ring-CNOT (Single Z0),0.8695652173913043
+ionosphere,PCA_4,12,Linear-CNOT (Single Z0),0.708695652173913
+ionosphere,PCA_4,12,Ring-CNOT (All-Z Mean),0.8678260869565217
+ionosphere,PCA_4,12,0-CNOT (All-Z Mean),0.8260869565217391
+ionosphere,MI_Top4,12,Logistic Regression,0.8330434782608696
+ionosphere,MI_Top4,12,Classical MLP (16 hidden),0.8608695652173912
+ionosphere,MI_Top4,12,XGBoost,0.9756521739130435
+ionosphere,MI_Top4,12,0-CNOT (Single Z0),0.7147826086956522
+ionosphere,MI_Top4,12,Ring-CNOT (Single Z0),0.8434782608695652
+ionosphere,MI_Top4,12,Linear-CNOT (Single Z0),0.921304347826087
+ionosphere,MI_Top4,12,Ring-CNOT (All-Z Mean),0.9078260869565218
+ionosphere,MI_Top4,12,0-CNOT (All-Z Mean),0.8869565217391304
+ionosphere,PCA_4,34,Logistic Regression,0.908695652173913
+ionosphere,PCA_4,34,Classical MLP (16 hidden),0.9252173913043478
+ionosphere,PCA_4,34,XGBoost,0.9539130434782608
+ionosphere,PCA_4,34,0-CNOT (Single Z0),0.7034782608695652
+ionosphere,PCA_4,34,Ring-CNOT (Single Z0),0.8278260869565218
+ionosphere,PCA_4,34,Linear-CNOT (Single Z0),0.7217391304347827
+ionosphere,PCA_4,34,Ring-CNOT (All-Z Mean),0.86
+ionosphere,PCA_4,34,0-CNOT (All-Z Mean),0.831304347826087
+ionosphere,MI_Top4,34,Logistic Regression,0.7582608695652173
+ionosphere,MI_Top4,34,Classical MLP (16 hidden),0.8617391304347826
+ionosphere,MI_Top4,34,XGBoost,0.9678260869565217
+ionosphere,MI_Top4,34,0-CNOT (Single Z0),0.692608695652174
+ionosphere,MI_Top4,34,Ring-CNOT (Single Z0),0.8817391304347825
+ionosphere,MI_Top4,34,Linear-CNOT (Single Z0),0.7660869565217391
+ionosphere,MI_Top4,34,Ring-CNOT (All-Z Mean),0.9452173913043479
+ionosphere,MI_Top4,34,0-CNOT (All-Z Mean),0.782608695652174
+ionosphere,PCA_4,56,Logistic Regression,0.8860869565217391
+ionosphere,PCA_4,56,Classical MLP (16 hidden),0.8052173913043478
+ionosphere,PCA_4,56,XGBoost,0.9026086956521739
+ionosphere,PCA_4,56,0-CNOT (Single Z0),0.5521739130434783
+ionosphere,PCA_4,56,Ring-CNOT (Single Z0),0.8008695652173914
+ionosphere,PCA_4,56,Linear-CNOT (Single Z0),0.5565217391304348
+ionosphere,PCA_4,56,Ring-CNOT (All-Z Mean),0.7947826086956522
+ionosphere,PCA_4,56,0-CNOT (All-Z Mean),0.7591304347826087
+ionosphere,MI_Top4,56,Logistic Regression,0.8339130434782609
+ionosphere,MI_Top4,56,Classical MLP (16 hidden),0.8469565217391305
+ionosphere,MI_Top4,56,XGBoost,0.9895652173913043
+ionosphere,MI_Top4,56,0-CNOT (Single Z0),0.6682608695652174
+ionosphere,MI_Top4,56,Ring-CNOT (Single Z0),0.9417391304347826
+ionosphere,MI_Top4,56,Linear-CNOT (Single Z0),0.7691304347826087
+ionosphere,MI_Top4,56,Ring-CNOT (All-Z Mean),0.9426086956521739
+ionosphere,MI_Top4,56,0-CNOT (All-Z Mean),0.928695652173913
+ionosphere,PCA_4,78,Logistic Regression,0.7860869565217391
+ionosphere,PCA_4,78,Classical MLP (16 hidden),0.808695652173913
+ionosphere,PCA_4,78,XGBoost,0.9295652173913043
+ionosphere,PCA_4,78,0-CNOT (Single Z0),0.5713043478260869
+ionosphere,PCA_4,78,Ring-CNOT (Single Z0),0.7330434782608696
+ionosphere,PCA_4,78,Linear-CNOT (Single Z0),0.6208695652173912
+ionosphere,PCA_4,78,Ring-CNOT (All-Z Mean),0.7539130434782608
+ionosphere,PCA_4,78,0-CNOT (All-Z Mean),0.7513043478260869
+ionosphere,MI_Top4,78,Logistic Regression,0.7539130434782608
+ionosphere,MI_Top4,78,Classical MLP (16 hidden),0.8678260869565217
+ionosphere,MI_Top4,78,XGBoost,0.9739130434782608
+ionosphere,MI_Top4,78,0-CNOT (Single Z0),0.547391304347826
+ionosphere,MI_Top4,78,Ring-CNOT (Single Z0),0.8843478260869565
+ionosphere,MI_Top4,78,Linear-CNOT (Single Z0),0.7295652173913043
+ionosphere,MI_Top4,78,Ring-CNOT (All-Z Mean),0.8252173913043478
+ionosphere,MI_Top4,78,0-CNOT (All-Z Mean),0.78
+ionosphere,PCA_4,90,Logistic Regression,0.9365217391304348
+ionosphere,PCA_4,90,Classical MLP (16 hidden),0.9304347826086956
+ionosphere,PCA_4,90,XGBoost,0.9686956521739131
+ionosphere,PCA_4,90,0-CNOT (Single Z0),0.7643478260869565
+ionosphere,PCA_4,90,Ring-CNOT (Single Z0),0.8695652173913043
+ionosphere,PCA_4,90,Linear-CNOT (Single Z0),0.7382608695652173
+ionosphere,PCA_4,90,Ring-CNOT (All-Z Mean),0.8834782608695653
+ionosphere,PCA_4,90,0-CNOT (All-Z Mean),0.9104347826086956
+ionosphere,MI_Top4,90,Logistic Regression,0.8721739130434782
+ionosphere,MI_Top4,90,Classical MLP (16 hidden),0.9034782608695653
+ionosphere,MI_Top4,90,XGBoost,0.9265217391304347
+ionosphere,MI_Top4,90,0-CNOT (Single Z0),0.7856521739130435
+ionosphere,MI_Top4,90,Ring-CNOT (Single Z0),0.9113043478260869
+ionosphere,MI_Top4,90,Linear-CNOT (Single Z0),0.7678260869565218
+ionosphere,MI_Top4,90,Ring-CNOT (All-Z Mean),0.8721739130434782
+ionosphere,MI_Top4,90,0-CNOT (All-Z Mean),0.88
