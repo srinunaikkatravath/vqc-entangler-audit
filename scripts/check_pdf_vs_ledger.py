@@ -12,7 +12,7 @@ import re
 import sys
 import pandas as pd
 
-PDF_PATH = "paper/main.pdf"
+PDF_PATH = "paper/VQC_Entangler_Pruning_Audit_IEEE.pdf"
 LEDGER_PATH = "CLAIMS_LEDGER.md"
 NUMBERS_CSV = "results/paper_numbers.csv"
 NUMBERS_TEX = "paper/numbers.tex"
